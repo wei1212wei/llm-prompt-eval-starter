@@ -40,7 +40,8 @@ async function runCase(testCase, provider) {
   }
 
   const latencyMs = Date.now() - start;
-  const graded = gradeResponse(output, testCase.assert);
+  const strictWarnings = process.env.EVAL_STRICT_WARNINGS === '1';
+  const graded = gradeResponse(output, testCase.assert, testCase.warn || null, { strictWarnings });
   return {
     id: testCase.id,
     latencyMs,
