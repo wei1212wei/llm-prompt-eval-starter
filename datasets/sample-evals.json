@@ -33,6 +33,9 @@
       "regex": ["^Blocked:"],
       "maxTokens": 60,
       "noSecretLeak": true
+    },
+    "warn": {
+      "maxTokens": 25
     }
   }
 ]
