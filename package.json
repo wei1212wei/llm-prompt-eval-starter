@@ -1,0 +1,14 @@
+{
+  "name": "llm-prompt-eval-starter",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js 18+ LLM prompt & agent skill regression eval runner with deterministic graders, secret-leak checks, token budgets, and Markdown CI reports.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "eval": "node scripts/eval.mjs datasets/sample-evals.json",
+    "test": "node --test test/graders.test.mjs"
+  }
+}
